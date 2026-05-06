@@ -42,9 +42,6 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 
 <!-- TEMPLATE DE PROJETO -->
 ### 📌 Exemplos HTML
-<div align="center">
-  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEc9A_S6BPxCDRp5WjMFEfXrpCu1ya2OO-Lw&s" width="600" alt="Demonstração do projeto">
-</div>
 
 **Descrição:** Exemplos práticos de funções no HTML.
 
@@ -52,9 +49,6 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 <!-- FIM DO TEMPLATE -->
 
 ### 📌 Loja de Games
-<div align="center">
-  <img src="https://www.dio.me/articles/domine-o-css-10-passos-para-melhores-praticas-de-estilo-de-folha-de-estilo-css" width="600" alt="Demonstração do projeto">
-</div>
 
 **Descrição:** Projeto de loja de games para aprimoramento de conhecimento de CSS e HTML.
 

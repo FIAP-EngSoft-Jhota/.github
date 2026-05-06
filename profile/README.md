@@ -19,11 +19,11 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 ## ⚙️ Edge Computing e Computer Systems
 > **Tecnologia:** C
 
-### 📌 [Nome do Projeto]
+### 📌 Projeto-CP1: Sistema Monitoramento de Luminosidade
 
-**Descrição:** ...
+**Descrição:** Este projeto implementa um sistema de monitoramento de luminosidade utilizando um sensor LDR conectado a um Arduino. A intensidade da luz ambiente é convertida em uma porcentagem (0% a 100%) e exibida em um display LCD 16x2.
 
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/CP1-MonitoramentoLuminosidade)
 
 ---
 

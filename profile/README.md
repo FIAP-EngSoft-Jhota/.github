@@ -11,7 +11,7 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 ### 📌 Validador de Autenticidade de Medicamentos (CP1)
 **Descrição:** Algoritmo desenvolvido em Python que valida códigos de lote através de um sistema de regras lógicas baseadas em paridade e divisibilidade matemática.
 
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JhotaGab/CP1-ValidadorAutenticidade)
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/CP1-ValidadorAutenticidade)
 
 ---
 

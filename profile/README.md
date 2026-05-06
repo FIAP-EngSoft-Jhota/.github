@@ -8,11 +8,10 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 ## 🐍 Computational Thinking with Python
 > **Tecnologia:** Python
 
-### 📌 [Nome do Projeto]
+### 📌 Validador de Autenticidade de Medicamentos (CP1)
+**Descrição:** Algoritmo desenvolvido em Python que valida códigos de lote através de um sistema de regras lógicas baseadas em paridade e divisibilidade matemática.
 
-**Descrição:** ...
-
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JhotaGab/CP1-ValidadorAutenticidade)
 
 ---
 
@@ -30,12 +29,6 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 ## 🎨 Front-end Design
 > **Tecnologias:** HTML, CSS (Futuro: React, Node.js)
 
-### 📌 Exemplos HTML
-
-**Descrição:** Exemplos práticos de funções no HTML.
-
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/exemplosHTML)
-
 ### 📌 Loja de Games
 
 **Descrição:** Projeto de loja de games para aprimoramento de conhecimento de CSS e HTML.
@@ -46,13 +39,7 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 
 ## 🌐 Web Development
 > **Tecnologia:** JavaScript
-
-### 📌 Operadores e Estrururas Condicionais
-
-**Descrição:** Exemplos de operadores e estruturas de repetição como FOR.
-
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/VariaveisEstruturasJS)
-
+> 
 ### 📌 Métodos e DOM (Document Object Model)
 
 **Descrição:** Metodos: trim, includes, to(Lower/Upper)Case, split, join, toFixed e iniciando o aprendizado de DOM na prática.

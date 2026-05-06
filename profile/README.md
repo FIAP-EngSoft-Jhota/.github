@@ -41,14 +41,24 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 > **Tecnologias:** HTML, CSS (Futuro: React, Node.js)
 
 <!-- TEMPLATE DE PROJETO -->
-### 📌 [Nome do Projeto]
+### 📌 Exemplos HTML
 <div align="center">
-  <img src="COLE_O_LINK_DA_IMAGEM_OU_GIF_AQUI" width="600" alt="Demonstração do projeto">
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQEc9A_S6BPxCDRp5WjMFEfXrpCu1ya2OO-Lw&s" width="600" alt="Demonstração do projeto">
 </div>
 
-**Descrição:** Breve explicação da interface desenvolvida e técnicas de design responsivo aplicadas.
+**Descrição:** Exemplos práticos de funções no HTML.
 
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
+[![Acessar Repositório](https://github.com/FIAP-EngSoft-Jhota/exemplosHTML)](LINK_DO_REPOSITORIO)
+<!-- FIM DO TEMPLATE -->
+
+### 📌 Loja de Games
+<div align="center">
+  <img src="https://www.dio.me/articles/domine-o-css-10-passos-para-melhores-praticas-de-estilo-de-folha-de-estilo-css" width="600" alt="Demonstração do projeto">
+</div>
+
+**Descrição:** Projeto de loja de games para aprimoramento de conhecimento de CSS e HTML.
+
+[![Acessar Repositório](https://github.com/FIAP-EngSoft-Jhota/projeto-FrontLoja)](LINK_DO_REPOSITORIO)
 <!-- FIM DO TEMPLATE -->
 
 ---

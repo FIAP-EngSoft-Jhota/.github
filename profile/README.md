@@ -8,65 +8,53 @@ Repositório central de versionamento e documentação dos projetos desenvolvido
 ## 🐍 Computational Thinking with Python
 > **Tecnologia:** Python
 
-<!-- TEMPLATE DE PROJETO (Copie este bloco para cada novo projeto) -->
 ### 📌 [Nome do Projeto]
-<div align="center">
-  <img src="COLE_O_LINK_DA_IMAGEM_OU_GIF_AQUI" width="600" alt="Demonstração do projeto">
-</div>
 
-**Descrição:** Breve explicação objetiva de 1 a 2 linhas sobre o problema resolvido ou o objetivo acadêmico do laboratório.
+**Descrição:** ...
 
 [![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
-<!-- FIM DO TEMPLATE -->
 
 ---
 
 ## ⚙️ Edge Computing e Computer Systems
 > **Tecnologia:** C
 
-<!-- TEMPLATE DE PROJETO -->
 ### 📌 [Nome do Projeto]
-<div align="center">
-  <img src="COLE_O_LINK_DA_IMAGEM_OU_GIF_AQUI" width="600" alt="Demonstração do projeto">
-</div>
 
-**Descrição:** Breve explicação do projeto (ex: manipulação de hardware, ponteiros, gerenciamento de memória).
+**Descrição:** ...
 
 [![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
-<!-- FIM DO TEMPLATE -->
 
 ---
 
 ## 🎨 Front-end Design
 > **Tecnologias:** HTML, CSS (Futuro: React, Node.js)
 
-<!-- TEMPLATE DE PROJETO -->
 ### 📌 Exemplos HTML
 
 **Descrição:** Exemplos práticos de funções no HTML.
 
-[![Acessar Repositório](https://github.com/FIAP-EngSoft-Jhota/exemplosHTML)](LINK_DO_REPOSITORIO)
-<!-- FIM DO TEMPLATE -->
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/exemplosHTML)
 
 ### 📌 Loja de Games
 
 **Descrição:** Projeto de loja de games para aprimoramento de conhecimento de CSS e HTML.
 
-[![Acessar Repositório](https://github.com/FIAP-EngSoft-Jhota/projeto-FrontLoja)](LINK_DO_REPOSITORIO)
-<!-- FIM DO TEMPLATE -->
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/projeto-FrontLoja)
 
 ---
 
 ## 🌐 Web Development
 > **Tecnologia:** JavaScript
 
-<!-- TEMPLATE DE PROJETO -->
-### 📌 [Nome do Projeto]
-<div align="center">
-  <img src="COLE_O_LINK_DA_IMAGEM_OU_GIF_AQUI" width="600" alt="Demonstração do projeto">
-</div>
+### 📌 Operadores e Estrururas Condicionais
 
-**Descrição:** Breve explicação da lógica web aplicada, manipulação de DOM ou consumo de APIs.
+**Descrição:** Exemplos de operadores e estruturas de repetição como FOR.
 
-[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](LINK_DO_REPOSITORIO)
-<!-- FIM DO TEMPLATE -->
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/VariaveisEstruturasJS)
+
+### 📌 Métodos e DOM (Document Object Model)
+
+**Descrição:** Metodos: trim, includes, to(Lower/Upper)Case, split, join, toFixed e iniciando o aprendizado de DOM na prática.
+
+[![Acessar Repositório](https://img.shields.io/badge/Acessar_Repositório-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/FIAP-EngSoft-Jhota/MetodosDomFilRed-JS-WEB)

@@ -12,9 +12,10 @@ O repositório está organizado cronologicamente por ano letivo, contendo as dis
 
 ## Estatísticas do Repositório
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FIAP-EngSoft-Jhota&layout=compact&theme=dark&hide_border=false&border_radius=10&border_color=D32F2F&title_color=D32F2F" alt="Linguagens mais utilizadas" />
-</div>
+<p align="center">
+  <img height="155" src="https://github-stats-extended.vercel.app/api?username=FIAP-EngSoft-Jhota&show_icons=true&hide_border=true&title_color=7F7CFF&icon_color=7F7CFF&text_color=A9B1D6&theme=tokyonight" alt="Estatísticas do GitHub" />
+  <img height="155" src="https://github-stats-extended.vercel.app/api/top-langs/?username=FIAP-EngSoft-Jhota&layout=compact&hide_border=true&title_color=7F7CFF&text_color=A9B1D6&theme=tokyonight" alt="Linguagens mais usadas" />
+</p>
 
 ---
 
